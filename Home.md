@@ -33,7 +33,7 @@ export function compressPhp() {
 
 ### Options
 
-#### **binary**: string = `"php"`
+#### **binary** : string = `"php"`
 The plug-in relies on the availability of the [PHP](https://www.php.net) executable on the target system. By default, the plug-in will use the `php` binary found on the system path.
 
 If the plug-in cannot find the default `php` binary, or if you want to use a different one, you can provide the path to the `php` executable by using the `binary` option:
