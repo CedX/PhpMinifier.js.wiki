@@ -8,3 +8,11 @@ npm install @cedx/gulp-php-minify
 ```
 
 For detailed instructions, see the [installation guide](Installation).
+
+## Usage
+TODO
+
+## See also
+- [API reference](https://cedx.github.io/gulp-php-minify)
+- [npm package](https://www.npmjs.com/package/@cedx/gulp-php-minify)
+- [Code coverage](https://app.codecov.io/gh/cedx/gulp-php-minify)
