@@ -39,13 +39,14 @@ The plug-in relies on the availability of the [PHP](https://www.php.net) executa
 If the plug-in cannot find the default `php` binary, or if you want to use a different one, you can provide the path to the `php` executable by using the `binary` option:
 
 ```js
-import {phpMinify} from '@cedx/gulp-php-minify';
-import gulp from 'gulp';
+import gulp from "gulp";
+import phpMinify from "@cedx/gulp-php-minify";
 
-gulp.task('compressPhp', () => gulp.src('path/to/**/*.php', {read: false})
-  .pipe(phpMinify({binary: String.raw`C:\Program Files\PHP\php.exe`}))
-  .pipe(gulp.dest('path/to/out'))
-);
+export function compressPhp() {
+  return gulp.src("path/to/**/*.php", {read: false})
+    .pipe(phpMinify({binary: "C:\\Program Files\\PHP\\php.exe"))
+    .pipe(gulp.dest("path/to/out"));
+}
 ```
 
 #### **mode**: TransformMode = `"safe"`
@@ -55,26 +56,28 @@ The plug-in can work in two manners, which can be selected using the `mode` opti
 - the `fast` mode: as its name implies, this mode is very fast, but it is not very reliable. It spawns a PHP web server that processes the input files, but on some systems this fails. This mode requires a [PHP](https://www.php.net) runtime version **7.2 or later**.
 
 ```js
-import {phpMinify, TransformMode} from '@cedx/gulp-php-minify';
-import gulp from 'gulp';
+import gulp from "gulp";
+import phpMinify from "@cedx/gulp-php-minify";
 
-gulp.task('compressPhp', () => gulp.src('path/to/**/*.php', {read: false})
-  .pipe(phpMinify({mode: TransformMode.fast}))
-  .pipe(gulp.dest('path/to/out'))
-);
+export function compressPhp() {
+  return gulp.src("path/to/**/*.php", {read: false})
+    .pipe(phpMinify({mode: "fast"))
+    .pipe(gulp.dest("path/to/out"));
+}
 ```
 
 #### **silent**: boolean = `false`
 By default, the plug-in prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option to `true`.
 
 ```js
-import {phpMinify} from '@cedx/gulp-php-minify';
-import gulp from 'gulp';
+import gulp from "gulp";
+import phpMinify from "@cedx/gulp-php-minify";
 
-gulp.task('compressPhp', () => gulp.src('path/to/**/*.php', {read: false})
-  .pipe(phpMinify({silent: true}))
-  .pipe(gulp.dest('path/to/out'))
-);
+export function compressPhp() {
+  return gulp.src("path/to/**/*.php", {read: false})
+    .pipe(phpMinify({silent: true))
+    .pipe(gulp.dest("path/to/out"));
+}
 ```
 
 ## See also
