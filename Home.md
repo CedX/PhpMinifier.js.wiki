@@ -33,7 +33,7 @@ export function compressPhp() {
 
 ### Options
 
-#### **binary** : string = `"php"`
+#### **binary**: string = `"php"`
 The plug-in relies on the availability of the [PHP](https://www.php.net) executable on the target system. By default, the plug-in will use the `php` binary found on the system path.
 
 If the plug-in cannot find the default `php` binary, or if you want to use a different one, you can provide the path to the `php` executable by using the `binary` option:
@@ -53,7 +53,7 @@ export function compressPhp() {
 The plug-in can work in two manners, which can be selected using the `mode` option:
 
 - the `safe` mode: as its name implies, this mode is very reliable. But it is also very slow as it spawns a new PHP process for every file to be processed. This is the default mode.
-- the `fast` mode: as its name implies, this mode is very fast, but it is not very reliable. It spawns a PHP web server that processes the input files, but on some systems this fails. This mode requires a [PHP](https://www.php.net) runtime version **7.2 or later**.
+- the `fast` mode: as its name implies, this mode is very fast, but it is not very reliable. It spawns a PHP web server that processes the input files, but on some systems this fails.
 
 ```js
 import gulp from "gulp";
@@ -65,6 +65,8 @@ export function compressPhp() {
     .pipe(gulp.dest("path/to/out"));
 }
 ```
+
+> The plug-in defaults to the safe mode, but you should really give a try to the fast one. The difference is very noticeable.
 
 #### **silent**: boolean = `false`
 By default, the plug-in prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option to `true`.
