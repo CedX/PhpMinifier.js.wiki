@@ -44,7 +44,7 @@ import phpMinify from "@cedx/gulp-php-minify";
 
 export function compressPhp() {
   return gulp.src("path/to/**/*.php", {read: false})
-    .pipe(phpMinify({binary: "C:\\Program Files\\PHP\\php.exe"))
+    .pipe(phpMinify({binary: "C:\\Program Files\\PHP\\php.exe"}))
     .pipe(gulp.dest("path/to/out"));
 }
 ```
@@ -61,7 +61,7 @@ import phpMinify from "@cedx/gulp-php-minify";
 
 export function compressPhp() {
   return gulp.src("path/to/**/*.php", {read: false})
-    .pipe(phpMinify({mode: "fast"))
+    .pipe(phpMinify({mode: "fast"}))
     .pipe(gulp.dest("path/to/out"));
 }
 ```
@@ -77,7 +77,7 @@ import phpMinify from "@cedx/gulp-php-minify";
 
 export function compressPhp() {
   return gulp.src("path/to/**/*.php", {read: false})
-    .pipe(phpMinify({silent: true))
+    .pipe(phpMinify({silent: true}))
     .pipe(gulp.dest("path/to/out"));
 }
 ```
