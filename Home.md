@@ -83,6 +83,6 @@ export function compressPhp() {
 ```
 
 ## See also
-- [API reference](https://cedx.github.io/gulp-php-minify)
+- [API reference](https://docs.belin.io/gulp-php-minify)
 - [npm package](https://www.npmjs.com/package/@cedx/gulp-php-minify)
 - [Code coverage](https://app.codecov.io/gh/cedx/gulp-php-minify)
