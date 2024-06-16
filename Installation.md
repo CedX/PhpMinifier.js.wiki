@@ -1,15 +1,12 @@
 ## Requirements
-Before installing **Gulp-PHP-Minify**, you need to make sure you have [Node.js](https://nodejs.org)
+Before installing **PHP Minifier**, you need to make sure you have [Node.js](https://nodejs.org)
 and [npm](https://www.npmjs.com), the Node.js package manager, up and running.
-		
-You can verify if you're already good to go with the following commands:
+
+You can verify if you're already good to go with the following command:
 
 ```shell
 node --version
-# v18.1.0
-
-npm --version
-# 8.8.0
+# v22.0.0
 ```
 
 ## Installing with npm package manager
@@ -18,12 +15,12 @@ npm --version
 From a command prompt, run:
 
 ```shell
-npm install @cedx/gulp-php-minify
+npm install @cedx/php-minifier
 ```
 
 ### 2. Import it
-Now in your [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) code, you can use:
+Now in your [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript) code, you can use:
 
 ```js
-import phpMinify from "@cedx/gulp-php-minify";
+import phpMinifier from "@cedx/php-minifier";
 ```
