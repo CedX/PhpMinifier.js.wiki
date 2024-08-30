@@ -11,7 +11,6 @@ Minify PHP source code by removing comments and whitespace.
     input  : The input directory.
     output : The output directory.
 
-
   Flags:
          --binary, -b : The path to the PHP executable.
       --extension, -e : The extension of the PHP files to process. Defaults to "php".
