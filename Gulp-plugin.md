@@ -15,7 +15,7 @@ export function compressPhp() {
 }
 ```
 
-> [!WARNING]
+> [!IMPORTANT]
 > The plugin only needs the file paths, so you should specify the `read` option to `false`
 > when providing the file list, and you should not have any other plugin before it.
 
