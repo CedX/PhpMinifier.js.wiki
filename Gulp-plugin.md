@@ -36,7 +36,7 @@ export function compressPhp() {
 }
 ```
 
-### **mode**: TransformMode = `"safe"`
+### **mode**: string = `"safe"`
 The plugin can work in two manners, which can be selected using the `mode` option:
 
 - the `safe` mode: as its name implies, this mode is very reliable. But it is also very slow as it spawns a new PHP process for every file to be processed. This is the default mode.
