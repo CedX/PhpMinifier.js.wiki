@@ -5,12 +5,12 @@ Once you're familiar with that process, you may install this plugin.
 The plugin takes a list of [PHP](https://www.php.net) scripts as input, and removes the comments and whitespace in these files by applying the [`php_strip_whitespace()`](https://www.php.net/manual/en/function.php-strip-whitespace.php) function on their contents:
 
 ```js
+import {phpMinify} from "@cedx/php-minifier";
 import gulp from "gulp";
-import phpMinifier from "@cedx/php-minifier";
 
 export function compressPhp() {
   return gulp.src("path/to/**/*.php", {read: false})
-    .pipe(phpMinifier())
+    .pipe(phpMinify())
     .pipe(gulp.dest("path/to/out"));
 }
 ```
@@ -26,12 +26,12 @@ The plugin relies on the availability of the [PHP](https://www.php.net) executab
 If the plugin cannot find the default `php` binary, or if you want to use a different one, you can provide the path to the `php` executable by using the `binary` option:
 
 ```js
+import {phpMinify} from "@cedx/php-minifier";
 import gulp from "gulp";
-import phpMinifier from "@cedx/php-minifier";
 
 export function compressPhp() {
   return gulp.src("path/to/**/*.php", {read: false})
-    .pipe(phpMinifier({binary: "C:\\Program Files\\PHP\\php.exe"}))
+    .pipe(phpMinify({binary: "C:\\Program Files\\PHP\\php.exe"}))
     .pipe(gulp.dest("path/to/out"));
 }
 ```
@@ -43,12 +43,12 @@ The plugin can work in two manners, which can be selected using the `mode` optio
 - the `fast` mode: as its name implies, this mode is very fast, but it is not always reliable. It spawns a PHP web server that processes the input files, but on some systems this fails.
 
 ```js
+import {phpMinify} from "@cedx/php-minifier";
 import gulp from "gulp";
-import phpMinifier from "@cedx/php-minifier";
 
 export function compressPhp() {
   return gulp.src("path/to/**/*.php", {read: false})
-    .pipe(phpMinifier({mode: "fast"}))
+    .pipe(phpMinify({mode: "fast"}))
     .pipe(gulp.dest("path/to/out"));
 }
 ```
@@ -61,12 +61,12 @@ export function compressPhp() {
 By default, the plugin prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option to `true`.
 
 ```js
+import {phpMinify} from "@cedx/php-minifier";
 import gulp from "gulp";
-import phpMinifier from "@cedx/php-minifier";
 
 export function compressPhp() {
   return gulp.src("path/to/**/*.php", {read: false})
-    .pipe(phpMinifier({silent: true}))
+    .pipe(phpMinify({silent: true}))
     .pipe(gulp.dest("path/to/out"));
 }
 ```
