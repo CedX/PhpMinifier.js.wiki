@@ -31,7 +31,7 @@ import gulp from "gulp";
 
 export function compressPhp() {
   return gulp.src("path/to/**/*.php", {read: false})
-    .pipe(phpMinify({binary: "C:\\Program Files\\PHP\\php.exe"}))
+    .pipe(phpMinify({binary: "C:/Program Files/PHP/php.exe"}))
     .pipe(gulp.dest("path/to/out"));
 }
 ```
