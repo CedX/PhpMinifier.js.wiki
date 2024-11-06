@@ -6,18 +6,20 @@ $ npx @cedx/php-minifier --help
 
 Minify PHP source code by removing comments and whitespace.
 
-> npx @cedx/php-minifier [flags] <input> [output]
+Usage:
+  php_minifier [options] <input> [output]
 
-    input  : The input directory.
-    output : The output directory.
+Arguments:
+  input            The path to the input directory.
+  output           The path to the output directory.
 
-  Flags:
-         --binary, -b : The path to the PHP executable.
-      --extension, -e : The extension of the PHP files to process. Defaults to "php".
-           --mode, -m : The operation mode of the minifier. Defaults to "safe".
-         --silent, -s : Value indicating whether to silence the minifier output.
-           --help, -h : Display this help.
-        --version, -v : Output the version number.
+Options:
+  -b, --binary     The path to the PHP executable.
+  -e, --extension  The extension of the PHP files to process. Defaults to "php".
+  -m, --mode       The operation mode of the minifier. Defaults to "safe".
+  -s, --silent     Value indicating whether to silence the minifier output.
+  -h, --help       Display this help.
+  -v, --version    Output the version number.
 ```
 
 For example:
