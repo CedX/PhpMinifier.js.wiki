@@ -16,4 +16,4 @@ For detailed instructions, see the [installation guide](Installation).
 - [Gulp plugin](Gulp-plugin)
 
 ## See also
-- [API reference](https://cedx.github.io/php-minifier)
+- [API reference](https://cedx.github.io/php-minifier.js)
