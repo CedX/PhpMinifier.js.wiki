@@ -1,4 +1,5 @@
-Minify [PHP](https://www.php.net) source code by removing comments and whitespace.
+Minify [PHP](https://www.php.net) source code by removing comments and whitespace.  
+Based on the [`php_strip_whitespace()`](https://www.php.net/manual/en/function.php-strip-whitespace.php) function.
 
 ## Quick start
 Install the latest version of **PHP Minifier** with [npm](https://www.npmjs.com) package manager:
