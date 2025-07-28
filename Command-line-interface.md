@@ -31,7 +31,7 @@ npx @cedx/php-minifier path/to/source/folder path/to/destination/folder
 # ...
 ```
 
-## Flags
+## Options
 
 ### --binary
 The minifier relies on the availability of the [PHP](https://www.php.net) executable on the target system. By default, the minifier will use the `php` binary found on the system path.  
