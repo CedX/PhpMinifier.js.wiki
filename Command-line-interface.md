@@ -17,7 +17,8 @@ Options:
   -b, --binary     The path to the PHP executable.
   -e, --extension  The extension of the PHP files to process. Defaults to "php".
   -m, --mode       The operation mode of the minifier. Defaults to "safe".
-  -s, --silent     Value indicating whether to silence the minifier output.
+  -r, --recursive  Whether to process the input directory recursively.
+  -s, --silent     Whether to silence the minifier output.
   -h, --help       Display this help.
   -v, --version    Output the version number.
 ```
@@ -61,6 +62,13 @@ npx @cedx/php-minifier --mode=fast path/to/source/folder
 > [!TIP]
 > The command line defaults to the `safe` mode, but you should really give a try to the `fast` one.  
 > The difference is very noticeable.
+
+### --recursive
+By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recursive` option:
+
+```shell
+npx @cedx/php-minifier --recursive path/to/source/folder
+```
 
 ### --silent
 By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option:
