@@ -1,4 +1,4 @@
-From a command prompt, you can invoke the `php_minifier` executable by using
+From a command prompt, you can invoke the `PhpMinifier` executable by using
 the [`npx` command](https://docs.npmjs.com/cli/commands/npx):
 
 ```shell
