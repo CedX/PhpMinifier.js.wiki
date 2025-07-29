@@ -13,6 +13,7 @@ For detailed instructions, see the [installation guide](Installation).
 ## Usage
 - [Command line interface](Command-line-interface)
 - [Gulp plugin](Gulp-plugin)
+- [Application programming interface](Application-programming-interface)
 
 ## See also
 - [API reference](https://cedx.github.io/php-minifier.js)
