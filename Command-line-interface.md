@@ -14,7 +14,7 @@ Arguments:
   output           The path to the output directory.
 
 Options:
-  -b, --binary     The path to the PHP executable.
+  -b, --binary     The path to the PHP executable. Defaults to "php".
   -e, --extension  The extension of the PHP files to process. Defaults to "php".
   -m, --mode       The operation mode of the minifier. Defaults to "safe".
   -r, --recursive  Whether to process the input directory recursively.
