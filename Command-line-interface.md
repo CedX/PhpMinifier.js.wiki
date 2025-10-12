@@ -63,16 +63,16 @@ npx @cedx/php-minifier --mode=fast path/to/source/folder
 > The command line defaults to the `safe` mode, but you should really give a try to the `fast` one.  
 > The difference is very noticeable.
 
-### --recursive
-By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recursive` option:
-
-```shell
-npx @cedx/php-minifier --recursive path/to/source/folder
-```
-
-### --silent
+### --quiet
 By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option:
 
 ```shell
-npx @cedx/php-minifier --silent path/to/source/folder
+npx @cedx/php-minifier --quiet path/to/source/folder
+```
+
+### --recurse
+By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recursive` option:
+
+```shell
+npx @cedx/php-minifier --recurse path/to/source/folder
 ```
