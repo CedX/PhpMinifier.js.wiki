@@ -17,8 +17,8 @@ Options:
   -b, --binary     The path to the PHP executable. Defaults to "php".
   -e, --extension  The extension of the PHP files to process. Defaults to "php".
   -m, --mode       The operation mode of the minifier. Defaults to "safe".
-  -r, --recursive  Whether to process the input directory recursively.
-  -s, --silent     Whether to silence the minifier output.
+  -q, --quiet      Whether to silence the minifier output.
+  -r, --recurse    Whether to process the input directory recursively.
   -h, --help       Display this help.
   -v, --version    Output the version number.
 ```
@@ -52,8 +52,8 @@ npx @cedx/php-minifier --extension=php8 path/to/source/folder
 ### --mode
 The minifier can work in two manners, which can be selected using the `mode` option:
 
-- the `safe` mode: as its name implies, this mode is very reliable. But it is also very slow as it spawns a new PHP process for every file to be processed. This is the default mode.
-- the `fast` mode: as its name implies, this mode is very fast, but it is not always reliable. It spawns a PHP web server that processes the input files, but on some systems this fails.
+- the `safe` mode: as its name implies, this mode is reliable. But it is also slow as it spawns a new PHP process for every file to be processed. This is the default mode, and the preferred one for processing a single PHP file.
+- the `fast` mode: as its name implies, this mode is faster, but it is not always reliable. It spawns a PHP web server that processes the input files, but on some systems this fails.
 
 ```shell
 npx @cedx/php-minifier --mode=fast path/to/source/folder
