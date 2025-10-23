@@ -55,10 +55,10 @@ export function compressPhp() {
 
 > [!TIP]
 > The plugin defaults to the `safe` mode, but you should really give a try to the `fast` one.  
-> The difference is very noticeable.
+> The difference is very noticeable with large file sets.
 
-### **silent**: boolean = `false`
-By default, the plugin prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option to `true`.
+### **quiet**: boolean = `false`
+By default, the plugin prints to the standard output the paths of the minified scripts. You can disable this output by setting the `quiet` option to `true`.
 
 ```js
 import {phpMinify} from "@cedx/php-minifier";
@@ -66,7 +66,7 @@ import gulp from "gulp";
 
 export function compressPhp() {
   return gulp.src("path/to/**/*.php", {read: false})
-    .pipe(phpMinify({silent: true}))
+    .pipe(phpMinify({quiet: true}))
     .pipe(gulp.dest("path/to/out"));
 }
 ```
