@@ -10,7 +10,7 @@ Usage:
   npx @cedx/php-minifier [options] <input> [output]
 
 Arguments:
-  input            The path to the input directory.
+  input            The path to the input file or directory.
   output           The path to the output directory.
 
 Options:
@@ -64,14 +64,14 @@ npx @cedx/php-minifier --mode=fast path/to/source/folder
 > The difference is very noticeable with large file sets.
 
 ### --quiet
-By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `silent` option:
+By default, the minifier prints to the standard output the paths of the minified scripts. You can disable this output by setting the `quiet` option:
 
 ```shell
 npx @cedx/php-minifier --quiet path/to/source/folder
 ```
 
 ### --recurse
-By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recursive` option:
+By default, the minifier will only process files located at the root of the input folder. To also process all subfolders and files recursively, set the `recurse` option:
 
 ```shell
 npx @cedx/php-minifier --recurse path/to/source/folder
